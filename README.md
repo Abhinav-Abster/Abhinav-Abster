@@ -16,7 +16,7 @@ Welcome to my GitHub profile! I'm a passionate developer with a love for buildin
 ### 🚀 Featured Projects
 
 ### 📊 GitHub Stats
-![Abster's GitHub stats](https://github-readme-stats.vercel.app/api?username=Abhinav-Abster&show_icons=true&theme=tokyonight)
+![Abster's GitHub stats](https://github-readme-stats.vercel.app/api?username=Abhinav-Abster&show_icons=true&theme=dracula)
 
 ### 📫 Connect With Me
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhinav-rana-98a62b310?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
