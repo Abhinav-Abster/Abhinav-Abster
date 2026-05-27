@@ -119,7 +119,10 @@ Welcome to my GitHub profile! I'm a passionate developer with love for building 
 
    ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=Abhinav-Abster&title=Visitors&left_color=&right_color=blue&left_text=Visitors&style=flat-square)
 
-
+<!-- Footer -->
+<div align="center">
+  <img src="https://raw.githubusercontent.com/catppuccin/catppuccin/main/assets/footers/gray0_ctp_on_line.svg?sanitize=true" />
+</div>
 
 <!---
 Abhinav-Abster/Abhinav-Abster is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
